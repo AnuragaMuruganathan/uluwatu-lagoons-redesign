@@ -1,0 +1,55 @@
+{
+  "site": "uluwatu-lagoons",
+  "originalUrl": "https://uluwatu-lagoons.com/",
+  "originalDomain": "uluwatu-lagoons.com",
+  "siteType": "single-page",
+  "industry": "villa-wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cinzel",
+    "allowed": ["Cinzel"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#153f4b", "#f4f0e8"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.28,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#64 Full-Bleed Image", "#63 Split-Screen", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": [
+    "Single-page consolidation of the original home, bungalows and retreat pages.",
+    "No section gaps, pinned sections, playback controls, slideshow counters or cursor effects.",
+    "Local responsive WebP assets with Next.js image optimization disabled."
+  ]
+}

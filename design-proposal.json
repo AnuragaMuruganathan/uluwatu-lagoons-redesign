@@ -1,0 +1,18 @@
+{
+  "site": "uluwatu-lagoons",
+  "industry": "villa-wellness-retreat",
+  "style": {
+    "primary": "#100 Coastal Minimalism",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#64 Full-Bleed Image", "#63 Split-Screen", "#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven", "#72 Scroll-Triggered Animation"]
+  },
+  "fonts": ["Cinzel"],
+  "palette": ["#153f4b", "#f4f0e8"],
+  "hero": "full-bleed lagoon photograph with monumental two-line Cinzel wordmark anchored low, static rather than pinned",
+  "sections": ["cinematic monument hero", "portrait and three-row introduction", "interactive editorial villa selector", "split bungalow story", "cafe and wellbeing asymmetric gallery", "display-email contact", "compact wordmark footer"],
+  "motifs": ["lagoon wave from the original circular logo used as a small static brand mark"],
+  "components": ["VillaSelector", "ContainedReveal", "ResponsivePicture", "CompactFooter"],
+  "header": "fixed ivory bar, original logo left, sentence-case navigation and solid booking action",
+  "footer": "compact ivory footer with original logo and deep blue links"
+}
